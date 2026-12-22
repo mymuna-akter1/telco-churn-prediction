@@ -1,0 +1,23 @@
+# Data dictionary — Telco Customer Churn
+
+- customerID: Unique ID for each customer. I will drop this before modeling.
+- gender: Customer's gender (Female/Male). I will drop this before modeling too.
+- SeniorCitizen: Whether the customer is a senior citizen (1 = yes, 0 = no).
+- Partner: Whether the customer has a partner (Yes/No).
+- Dependents: Whether the customer has dependents (Yes/No).
+- tenure: How many months the customer has stayed with the company.
+- PhoneService: Whether the customer has phone service (Yes/No).
+- MultipleLines: Whether the customer has multiple lines (Yes/No/No phone service).
+- InternetService: Type of internet service (DSL/Fiber optic/No).
+- OnlineSecurity: Whether the customer has online security (Yes/No/No internet service).
+- OnlineBackup: Whether the customer has online backup (Yes/No/No internet service).
+- DeviceProtection: Whether the customer has device protection (Yes/No/No internet service).
+- TechSupport: Whether the customer has tech support (Yes/No/No internet service).
+- StreamingTV: Whether the customer has streaming TV (Yes/No/No internet service).
+- StreamingMovies: Whether the customer has streaming movies (Yes/No/No internet service).
+- Contract: Contract length (Month-to-month/One year/Two year).
+- PaperlessBilling: Whether the customer uses paperless billing (Yes/No).
+- PaymentMethod: Payment method (Electronic check/Mailed check/Bank transfer (automatic)/Credit card (automatic)).
+- MonthlyCharges: Monthly charge amount in currency units.
+- TotalCharges: Total amount charged so far. The 11 blanks were set to 0 because those customers have tenure 0 and were not billed yet.
+- Churn: Whether the customer left (1 = yes, 0 = no). This is the target column.
